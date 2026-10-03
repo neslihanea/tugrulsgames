@@ -130,6 +130,236 @@ document.addEventListener("DOMContentLoaded", () => {
     '🏳️': 'Diğer'
   };
 
+  // Team search aliases mapping common nicknames, Turkish names, and alternate spellings
+  const TEAM_SEARCH_ALIASES = {
+    // Süper Lig & 1. Lig
+    gs: ["galatasaray", "cimbom", "aslanlar", "gs", "gala"],
+    fb: ["fenerbahce", "fenerbahçe", "fener", "kanarya", "fb"],
+    bjk: ["besiktas", "beşiktaş", "kartal", "kara kartal", "bjk"],
+    ts: ["trabzonspor", "trabzon", "firtina", "fırtına", "ts"],
+    ibs: ["basaksehir", "başakşehir", "istanbul basaksehir", "istanbul başakşehir", "ibb", "rams basaksehir", "rams başakşehir", "medipol basaksehir"],
+    svs: ["sivasspor", "sivas", "yigido", "yiğido", "svs"],
+    goz: ["goztepe", "göztepe", "goz goz", "göz göz"],
+    sam: ["samsunspor", "samsun"],
+    riz: ["rizespor", "rize", "caykur rizespor", "çaykur rizespor"],
+    aln: ["alanyaspor", "alanya", "corendon alanyaspor"],
+    kon: ["konyaspor", "konya", "tumosan konyaspor", "tümosan konyaspor"],
+    kas: ["kasimpasa", "kasımpaşa"],
+    gfk: ["gaziantep", "antep", "gaziantep fk", "gfk"],
+    koc: ["kocaelispor", "kocaeli", "korfez", "körfez"],
+    cor: ["corum", "çorum", "corum fk", "çorum fk"],
+    gb: ["genclerbirligi", "gençlerbirliği", "gencler", "gençler"],
+    erz: ["erzurumspor", "erzurum", "dadas", "dadaş"],
+    eyp: ["eyupspor", "eyüpspor", "eyup", "eyüp", "ikas eyupspor"],
+    ant: ["antalyaspor", "antalya"],
+    ads: ["adana demirspor", "adana demir", "adanademir", "ads", "simsekler", "şimşekler"],
+    kay: ["kayserispor", "kayseri", "bellona kayserispor"],
+    bdm: ["bodrum", "bodrumspor", "bodrum fk", "sipit bodrum fk"],
+    hty: ["hatayspor", "hatay", "atakas hatayspor"],
+
+    // La Liga
+    real: ["real madrid", "real", "madrid", "los blancos", "eflatun beyaz"],
+    barca: ["barcelona", "barca", "barça", "fc barcelona", "blaugrana", "katalan", "fcb"],
+    atm: ["atletico madrid", "atletico", "atlético", "atlético madrid", "atleti", "colchoneros", "atm"],
+    bilbao: ["athletic bilbao", "athletic", "bilbao", "athletic club"],
+    real_sociedad: ["real sociedad", "sociedad", "la real"],
+    villarreal: ["villarreal", "sarı denizaltı", "yellow submarine"],
+    betis: ["real betis", "betis", "verdiblancos"],
+    sevilla: ["sevilla", "sevil"],
+    valencia: ["valencia", "yarasalar"],
+    celta_vigo: ["celta vigo", "celta", "vigo"],
+    getafe: ["getafe"],
+    rayo: ["rayo vallecano", "rayo"],
+    osasuna: ["osasuna"],
+
+    // Premier League
+    mci: ["manchester city", "man city", "mancity", "city", "citizens", "mci"],
+    mun: ["manchester united", "manchester", "man united", "man utd", "manutd", "manu", "mun", "red devils", "kırmızı şeytanlar"],
+    ars: ["arsenal", "gunners", "topcular", "topçular", "ars"],
+    che: ["chelsea", "blues", "maviler", "che"],
+    liverpool: ["liverpool", "reds", "kırmızılar", "kirmizilar", "lfc", "liv"],
+    tot: ["tottenham", "tottenham hotspur", "spurs", "tot"],
+    aston_villa: ["aston villa", "aston", "villa"],
+    newcastle: ["newcastle", "newcastle united", "magpies"],
+    brighton: ["brighton", "brighton and hove albion", "seagulls"],
+    leeds: ["leeds", "leeds united"],
+    everton: ["everton", "toffees"],
+    brentford: ["brentford", "bees"],
+    hull: ["hull", "hull city", "tigers"],
+    forest: ["nottingham forest", "nottingham", "forest"],
+    palace: ["crystal palace", "palace"],
+    fulham: ["fulham", "cottagers"],
+    bournemouth: ["bournemouth", "cherries"],
+    ipswich: ["ipswich", "ipswich town", "tractor boys"],
+
+    // Serie A
+    milan: ["ac milan", "milan", "rossoneri"],
+    inter: ["inter", "inter milan", "internazionale", "nerazzurri"],
+    juventus: ["juventus", "juve", "bianconeri", "zebralar"],
+    napoli: ["napoli", "partenopei"],
+    roma: ["as roma", "roma", "giallorossi"],
+    lazio: ["lazio", "biancocelesti"],
+    atalanta: ["atalanta", "bergamo", "la dea"],
+    como: ["como", "como 1907"],
+    fiorentina: ["fiorentina", "viola"],
+    udinese: ["udinese"],
+    torino: ["torino", "toro"],
+    cagliari: ["cagliari"],
+    bologna: ["bologna", "rossoblu"],
+    monza: ["monza"],
+    genoa: ["genoa", "grifone"],
+
+    // Bundesliga
+    bayern: ["bayern münih", "bayern munih", "bayern munchen", "bayern münchen", "bayern munich", "bayern", "munih", "münih", "munchen", "münchen", "bavaria", "fc bayern"],
+    bvb: ["borussia dortmund", "dortmund", "bvb"],
+    leverkusen: ["bayer leverkusen", "leverkusen", "bayer 04"],
+    rbleipzig: ["rb leipzig", "leipzig", "red bull leipzig"],
+    frankfurt: ["eintracht frankfurt", "frankfurt"],
+    stuttgart: ["vfb stuttgart", "stuttgart"],
+    freiburg: ["sc freiburg", "freiburg"],
+    mainz: ["mainz", "mainz 05", "1 fsv mainz 05"],
+    augsburg: ["augsburg"],
+    bremen: ["werder bremen", "bremen"],
+    koln: ["1 fc koln", "fc köln", "fc koln", "köln", "koln", "cologne"],
+    hoffenheim: ["hoffenheim", "tsg hoffenheim"],
+    unionberlin: ["union berlin", "union"],
+    hamburg: ["hamburger sv", "hamburg", "hsv"],
+    schalke04: ["schalke", "schalke 04", "s04"],
+
+    // Ligue 1
+    psg: ["paris saint germain", "paris saint-germain", "paris sg", "psg", "paris"],
+    marseille: ["olympique marseille", "marseille", "marsilya", "om"],
+    lyon: ["olympique lyon", "olympique lyonnais", "lyon", "ol"],
+    monaco: ["as monaco", "monaco"],
+    lille: ["lille", "losc lille", "losc"],
+    lens: ["rc lens", "lens"],
+    rennes: ["stade rennais", "rennes"],
+    nice: ["ogc nice", "nice"],
+    strasbourg: ["strasbourg", "racing strasbourg"],
+
+    // Portugal, Netherlands & Belgium
+    sporting: ["sporting lizbon", "sporting lisbon", "sporting cp", "sporting"],
+    benfica: ["benfica", "sl benfica", "kartallar"],
+    porto: ["porto", "fc porto", "ejderhalar"],
+    braga: ["braga", "sc braga"],
+    ajax: ["ajax", "afc ajax", "amsterdam"],
+    psv: ["psv", "psv eindhoven"],
+    feyenoord: ["feyenoord", "rotterdam"],
+    az: ["az alkmaar", "az"],
+    twente: ["fc twente", "twente"],
+    clubbrugge: ["club brugge", "brugge"],
+    anderlecht: ["anderlecht", "rsc anderlecht"],
+    gent: ["kaa gent", "gent"],
+    genk: ["krc genk", "genk"],
+    antwerp: ["royal antwerp", "antwerp"],
+    unionsg: ["union sg", "union saint gilloise", "saint gilloise"],
+    charleroi: ["charleroi", "sporting charleroi"],
+
+    // Other European & Saudi
+    bodoglimt: ["bodo glimt", "bodo", "bodø/glimt", "bodo/glimt", "bodoglimt", "glimt"],
+    redstar: ["red star", "red star belgrade", "kızılyıldız", "kizilyildiz", "crvena zvezda"],
+    dinamozagreb: ["dinamo zagreb", "zagreb"],
+    copenhagen: ["fc copenhagen", "copenhagen", "kopenhag", "fc kobenhavn"],
+    midtjylland: ["fc midtjylland", "midtjylland"],
+    alnassr: ["al nassr", "al-nassr", "alnassr", "nassr"],
+    alhilal: ["al hilal", "al-hilal", "alhilal", "hilal"],
+    alittihad: ["al ittihad", "al-ittihad", "alittihad", "ittihad"],
+    alahli: ["al ahli", "al-ahli", "alahli", "ahli"],
+    rangers: ["rangers", "rangers fc", "glasgow rangers"],
+    celtic: ["celtic", "celtic fc", "glasgow celtic"],
+    salzburg: ["red bull salzburg", "salzburg", "rb salzburg"],
+    youngboys: ["bsc young boys", "young boys", "youngboys"],
+    sturmgraz: ["sk sturm graz", "sturm graz", "sturmgraz"],
+    panathinaikos: ["panathinaikos", "pana"],
+    olympiakos: ["olympiakos", "olympiacos"],
+    aekathens: ["aek athens", "aek atina", "aek"],
+    shakhtar: ["shakhtar donetsk", "shakhtar", "sahtar donetsk", "sahtar"],
+    dynamokyiv: ["dynamo kyiv", "dinamo kiev", "dynamo kiev", "kiev"],
+    paok: ["paok", "paok thessaloniki", "selanik"],
+    hearts: ["heart of midlothian", "hearts"],
+    ferencvaros: ["ferencvaros", "ferencváros"],
+    viktoriaplzen: ["viktoria plzen", "plzen"],
+    sparteprague: ["ac sparta praha", "sparta prag", "sparta prague", "sparta"],
+    slaviaprague: ["sk slavia praha", "slavia prag", "slavia prague", "slavia"]
+  };
+
+  // Helper to normalize search text: folds Turkish characters, removes accents & symbols
+  function normalizeSearchText(str) {
+    if (!str) return "";
+    return str
+      .toString()
+      .replace(/İ/g, "i")
+      .replace(/I/g, "i")
+      .replace(/ı/g, "i")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/ø/g, "o")
+      .replace(/æ/g, "ae")
+      .replace(/ß/g, "ss")
+      .replace(/ł/g, "l")
+      .replace(/[^a-z0-9]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim();
+  }
+
+  // Robust matching for transfer search across player name, seller team, nationality, and team aliases
+  function matchTransferSearch(item, normQuery) {
+    if (!normQuery) return true;
+
+    const queryWords = normQuery.split(" ").filter(Boolean);
+
+    // 1. Check player name
+    const normPlayerName = normalizeSearchText(item.player.name);
+    if (normPlayerName.includes(normQuery)) return true;
+    if (queryWords.length > 1 && queryWords.every(w => normPlayerName.includes(w))) {
+      return true;
+    }
+
+    // 2. Check seller team
+    if (item.sellerTeam) {
+      const teamId = (item.sellerTeam.id || "").toLowerCase();
+      const normTeamName = normalizeSearchText(item.sellerTeam.name);
+      const normTeamShort = normalizeSearchText(item.sellerTeam.shortName);
+      const normTeamId = normalizeSearchText(teamId);
+
+      // Exact match or contains
+      if (normTeamName === normQuery || normTeamShort === normQuery || normTeamId === normQuery) {
+        return true;
+      }
+      if (normTeamName.includes(normQuery)) {
+        return true;
+      }
+      if (normQuery.length >= 2 && (normTeamShort === normQuery || normTeamId === normQuery || queryWords.includes(normTeamShort) || queryWords.includes(normTeamId))) {
+        return true;
+      }
+      if (queryWords.length > 1 && queryWords.every(w => normTeamName.includes(w))) {
+        return true;
+      }
+
+      // Check team aliases
+      const aliases = TEAM_SEARCH_ALIASES[teamId] || [];
+      for (let i = 0; i < aliases.length; i++) {
+        const normAlias = normalizeSearchText(aliases[i]);
+        if (!normAlias) continue;
+        if (normAlias === normQuery) return true;
+        if (normAlias.includes(normQuery)) return true;
+        if (normAlias.length >= 4 && normQuery.includes(normAlias)) return true;
+        if (queryWords.length > 1 && queryWords.every(w => normAlias.includes(w))) {
+          return true;
+        }
+      }
+    }
+
+    // 3. Check nationality (flag & country name)
+    const normPlayerNat = normalizeSearchText(item.player.nat);
+    if (normPlayerNat && normPlayerNat.includes(normQuery)) return true;
+    const natCountry = FLAG_TO_COUNTRY_NAME[item.player.nat] || "";
+    if (natCountry && normalizeSearchText(natCountry).includes(normQuery)) return true;
+
+    return false;
+  }
+
   initApp();
 
   function initApp() {
@@ -1156,7 +1386,7 @@ document.addEventListener("DOMContentLoaded", () => {
         badge: "🌟 MAÇIN ADAMI"
       });
 
-      const commentaryBox = document.getElementById("match-commentary-box");
+      const commentaryBox = document.getElementById("commentary-stream");
       if (commentaryBox) {
         const motmCardHtml = `
           <div class="motm-card" style="margin-bottom:14px; padding:14px 18px; background:linear-gradient(135deg, rgba(245, 158, 11, 0.25), rgba(16, 185, 129, 0.2)); border:1.5px solid var(--accent-gold); border-radius:var(--radius-md); display:flex; align-items:center; justify-content:space-between; box-shadow:0 0 20px rgba(245, 158, 11, 0.3); animation:fadeIn 0.4s ease-out;">
@@ -1671,7 +1901,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const searchInput = document.getElementById("transfer-search-input");
     if (searchInput) {
       searchInput.addEventListener("input", (e) => {
-        transferSearchQuery = e.target.value.toLowerCase().trim();
+        transferSearchQuery = e.target.value.trim();
         renderTransferMarket();
       });
     }
@@ -2019,6 +2249,22 @@ document.addEventListener("DOMContentLoaded", () => {
       typeof ALHILAL_TEAM !== "undefined" ? ALHILAL_TEAM : null,
       typeof ALITTIHAD_TEAM !== "undefined" ? ALITTIHAD_TEAM : null,
       typeof ALAHLI_TEAM !== "undefined" ? ALAHLI_TEAM : null,
+      typeof RANGERS_TEAM !== "undefined" ? RANGERS_TEAM : null,
+      typeof CELTIC_TEAM !== "undefined" ? CELTIC_TEAM : null,
+      typeof SALZBURG_TEAM !== "undefined" ? SALZBURG_TEAM : null,
+      typeof YOUNGBOYS_TEAM !== "undefined" ? YOUNGBOYS_TEAM : null,
+      typeof STURMGRAZ_TEAM !== "undefined" ? STURMGRAZ_TEAM : null,
+      typeof PANATHINAIKOS_TEAM !== "undefined" ? PANATHINAIKOS_TEAM : null,
+      typeof OLYMPIAKOS_TEAM !== "undefined" ? OLYMPIAKOS_TEAM : null,
+      typeof AEKATHENS_TEAM !== "undefined" ? AEKATHENS_TEAM : null,
+      typeof SHAKHTAR_TEAM !== "undefined" ? SHAKHTAR_TEAM : null,
+      typeof DYNAMOKYIV_TEAM !== "undefined" ? DYNAMOKYIV_TEAM : null,
+      typeof PAOK_TEAM !== "undefined" ? PAOK_TEAM : null,
+      typeof HEARTS_TEAM !== "undefined" ? HEARTS_TEAM : null,
+      typeof FERENCVAROS_TEAM !== "undefined" ? FERENCVAROS_TEAM : null,
+      typeof VIKTORIAPLZEN_TEAM !== "undefined" ? VIKTORIAPLZEN_TEAM : null,
+      typeof SPARTEPRAGUE_TEAM !== "undefined" ? SPARTEPRAGUE_TEAM : null,
+      typeof SLAVIAPRAGUE_TEAM !== "undefined" ? SLAVIAPRAGUE_TEAM : null,
     ].filter(Boolean);
 
     europeanTeams.forEach(euroTeam => {
@@ -2029,6 +2275,32 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
 
+    // If search query is entered, ALSO include user's own team players so searching their team or player works!
+    if (transferSearchQuery && userTeam) {
+      userTeam.squad.forEach(player => {
+        availableList.push({
+          player: player,
+          sellerTeam: userTeam,
+          isUserTeam: true
+        });
+      });
+    }
+
+    // Deduplicate availableList by player unique name & position key so no player appears twice
+    const seenPlayerKeys = new Map();
+    availableList.forEach(item => {
+      const key = (item.player.name || "").trim().toLowerCase() + "_" + (item.player.pos || "");
+      if (!seenPlayerKeys.has(key)) {
+        seenPlayerKeys.set(key, item);
+      } else {
+        const existing = seenPlayerKeys.get(key);
+        if (!existing.isUserTeam && item.isUserTeam) {
+          seenPlayerKeys.set(key, item);
+        }
+      }
+    });
+    availableList = Array.from(seenPlayerKeys.values());
+
     // Filter by position & multi-filter criteria (rating, age, value, position)
     availableList = availableList.filter(item => matchesMultiFilter(item.player));
 
@@ -2037,18 +2309,10 @@ document.addEventListener("DOMContentLoaded", () => {
       availableList = availableList.filter(item => item.player.nat === transferNatFilter);
     }
 
-    // Filter by search query
+    // Filter by search query (team name, team aliases, player name, nationality)
     if (transferSearchQuery) {
-      availableList = availableList.filter(item => {
-        const natName = FLAG_TO_COUNTRY_NAME[item.player.nat] || "";
-        return (
-          item.player.name.toLowerCase().includes(transferSearchQuery) ||
-          item.sellerTeam.name.toLowerCase().includes(transferSearchQuery) ||
-          item.sellerTeam.shortName.toLowerCase().includes(transferSearchQuery) ||
-          item.player.nat.toLowerCase().includes(transferSearchQuery) ||
-          natName.toLowerCase().includes(transferSearchQuery)
-        );
-      });
+      const normQ = normalizeSearchText(transferSearchQuery);
+      availableList = availableList.filter(item => matchTransferSearch(item, normQ));
     }
 
     // Sort using selected criteria (rating, age, value)
@@ -2063,15 +2327,38 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
 
-    grid.innerHTML = availableList.slice(0, 60).map(item => {
+    const displayLimit = transferSearchQuery ? 120 : 60;
+    grid.innerHTML = availableList.slice(0, displayLimit).map(item => {
       const p = item.player;
       const t = item.sellerTeam;
+      const isMine = item.isUserTeam || (userTeam && t && t.id === userTeam.id);
       const valFloat = parseValToFloat(p.val);
       const fee = +((valFloat + 0.5).toFixed(2));
-      const canAfford = userTeam.budget >= fee;
+      const canAfford = userTeam ? userTeam.budget >= fee : false;
 
       const posClass = p.pos.toLowerCase();
       const avatarBg = p.photo ? `background-image:url('${p.photo}')` : '';
+
+      let actionBtn = "";
+      if (isMine) {
+        actionBtn = `
+          <button class="btn btn-secondary" disabled style="padding:6px 10px; font-size:11px; opacity:0.8; cursor:default; background:rgba(59, 130, 246, 0.15); border-color:rgba(59, 130, 246, 0.4); color:#60a5fa;">
+            🛡️ Kadronuzda
+          </button>
+        `;
+      } else if (canAfford) {
+        actionBtn = `
+          <button class="btn btn-primary buy-btn" data-team="${t.id}" data-name="${p.name}" data-fee="${fee}" style="padding:6px 12px; font-size:12px;">
+            🛒 Satın Al
+          </button>
+        `;
+      } else {
+        actionBtn = `
+          <button class="btn btn-secondary" disabled style="padding:6px 10px; font-size:11px; opacity:0.4; cursor:not-allowed;">
+            ❌ Yetersiz Bütçe
+          </button>
+        `;
+      }
 
       return `
         <div class="transfer-card">
@@ -2098,15 +2385,7 @@ document.addEventListener("DOMContentLoaded", () => {
               <div style="font-size:14px; font-weight:800; color:var(--accent-green); margin-top:2px;">Bonservis: €${fee}M</div>
             </div>
 
-            ${canAfford ? `
-              <button class="btn btn-primary buy-btn" data-team="${t.id}" data-name="${p.name}" data-fee="${fee}" style="padding:6px 12px; font-size:12px;">
-                🛒 Satın Al
-              </button>
-            ` : `
-              <button class="btn btn-secondary" disabled style="padding:6px 10px; font-size:11px; opacity:0.4; cursor:not-allowed;">
-                ❌ Yetersiz Bütçe
-              </button>
-            `}
+            ${actionBtn}
           </div>
         </div>
       `;
@@ -2134,16 +2413,10 @@ document.addEventListener("DOMContentLoaded", () => {
       squadList = squadList.filter(p => p.nat === transferNatFilter);
     }
 
-    // Filter by search query
+    // Filter by search query (team name, team aliases, player name, nationality)
     if (transferSearchQuery) {
-      squadList = squadList.filter(p => {
-        const natName = FLAG_TO_COUNTRY_NAME[p.nat] || "";
-        return (
-          p.name.toLowerCase().includes(transferSearchQuery) ||
-          p.nat.toLowerCase().includes(transferSearchQuery) ||
-          natName.toLowerCase().includes(transferSearchQuery)
-        );
-      });
+      const normQ = normalizeSearchText(transferSearchQuery);
+      squadList = squadList.filter(p => matchTransferSearch({ player: p, sellerTeam: userTeam }, normQ));
     }
 
     // Sort using selected criteria
@@ -2302,6 +2575,22 @@ document.addEventListener("DOMContentLoaded", () => {
         typeof ALHILAL_TEAM !== "undefined" ? ALHILAL_TEAM : null,
         typeof ALITTIHAD_TEAM !== "undefined" ? ALITTIHAD_TEAM : null,
         typeof ALAHLI_TEAM !== "undefined" ? ALAHLI_TEAM : null,
+        typeof RANGERS_TEAM !== "undefined" ? RANGERS_TEAM : null,
+        typeof CELTIC_TEAM !== "undefined" ? CELTIC_TEAM : null,
+        typeof SALZBURG_TEAM !== "undefined" ? SALZBURG_TEAM : null,
+        typeof YOUNGBOYS_TEAM !== "undefined" ? YOUNGBOYS_TEAM : null,
+        typeof STURMGRAZ_TEAM !== "undefined" ? STURMGRAZ_TEAM : null,
+        typeof PANATHINAIKOS_TEAM !== "undefined" ? PANATHINAIKOS_TEAM : null,
+        typeof OLYMPIAKOS_TEAM !== "undefined" ? OLYMPIAKOS_TEAM : null,
+        typeof AEKATHENS_TEAM !== "undefined" ? AEKATHENS_TEAM : null,
+        typeof SHAKHTAR_TEAM !== "undefined" ? SHAKHTAR_TEAM : null,
+        typeof DYNAMOKYIV_TEAM !== "undefined" ? DYNAMOKYIV_TEAM : null,
+        typeof PAOK_TEAM !== "undefined" ? PAOK_TEAM : null,
+        typeof HEARTS_TEAM !== "undefined" ? HEARTS_TEAM : null,
+        typeof FERENCVAROS_TEAM !== "undefined" ? FERENCVAROS_TEAM : null,
+        typeof VIKTORIAPLZEN_TEAM !== "undefined" ? VIKTORIAPLZEN_TEAM : null,
+        typeof SPARTEPRAGUE_TEAM !== "undefined" ? SPARTEPRAGUE_TEAM : null,
+        typeof SLAVIAPRAGUE_TEAM !== "undefined" ? SLAVIAPRAGUE_TEAM : null,
       ].filter(Boolean);
       sellerTeam = allEuroTeams.find(t => t.id === sellerTeamId) || null;
     }
