@@ -127,6 +127,11 @@ document.addEventListener("DOMContentLoaded", () => {
     '🇸🇦': 'Suudi Arabistan',
     '🇸🇱': 'Sierra Leone',
     '🇹🇳': 'Tunus',
+    '🇭🇹': 'Haiti',
+    '🇭🇳': 'Honduras',
+    '🇩🇴': 'Dominik Cumhuriyeti',
+    '🇿🇦': 'Güney Afrika',
+    '🇨🇷': 'Kosta Rika',
     '🏳️': 'Diğer'
   };
 
@@ -280,7 +285,20 @@ document.addEventListener("DOMContentLoaded", () => {
     ferencvaros: ["ferencvaros", "ferencváros"],
     viktoriaplzen: ["viktoria plzen", "plzen"],
     sparteprague: ["ac sparta praha", "sparta prag", "sparta prague", "sparta"],
-    slaviaprague: ["sk slavia praha", "slavia prag", "slavia prague", "slavia"]
+    slaviaprague: ["sk slavia praha", "slavia prag", "slavia prague", "slavia"],
+
+    // MLS
+    intermiamicf: ["inter miami", "inter miami cf", "miami", "mls", "mia"],
+    chicagofirefc: ["chicago fire", "chicago fire fc", "chicago", "mls", "chi"],
+    orlandocitysc: ["orlando city", "orlando city sc", "orlando", "mls", "orl"],
+    newyorkredbulls: ["new york red bulls", "ny red bulls", "red bulls", "new york rb", "mls", "rbny"],
+    losangelesgalaxy: ["la galaxy", "los angeles galaxy", "galaxy", "lag", "mls"],
+    lagalaxy: ["la galaxy", "los angeles galaxy", "galaxy", "lag", "mls"],
+    losangelesfc: ["los angeles fc", "lafc", "los angeles", "mls"],
+    lafc: ["los angeles fc", "lafc", "los angeles", "mls"],
+    austinfc: ["austin fc", "austin", "atx", "mls"],
+    fcdallas: ["fc dallas", "dallas", "dal", "mls"],
+    realsaltlake: ["real salt lake", "salt lake", "rsl", "mls"]
   };
 
   // Helper to normalize search text: folds Turkish characters, removes accents & symbols
@@ -2265,6 +2283,16 @@ document.addEventListener("DOMContentLoaded", () => {
       typeof VIKTORIAPLZEN_TEAM !== "undefined" ? VIKTORIAPLZEN_TEAM : null,
       typeof SPARTEPRAGUE_TEAM !== "undefined" ? SPARTEPRAGUE_TEAM : null,
       typeof SLAVIAPRAGUE_TEAM !== "undefined" ? SLAVIAPRAGUE_TEAM : null,
+      typeof INTER_MIAMI_TEAM !== "undefined" ? INTER_MIAMI_TEAM : null,
+      typeof CHICAGO_FIRE_TEAM !== "undefined" ? CHICAGO_FIRE_TEAM : null,
+      typeof ORLANDO_CITY_TEAM !== "undefined" ? ORLANDO_CITY_TEAM : null,
+      typeof NEW_YORK_RED_BULLS_TEAM !== "undefined" ? NEW_YORK_RED_BULLS_TEAM : null,
+      typeof LOS_ANGELES_GALAXY_TEAM !== "undefined" ? LOS_ANGELES_GALAXY_TEAM : null,
+      typeof LOS_ANGELES_TEAM !== "undefined" ? LOS_ANGELES_TEAM : null,
+      typeof AUSTIN_TEAM !== "undefined" ? AUSTIN_TEAM : null,
+      typeof DALLAS_TEAM !== "undefined" ? DALLAS_TEAM : null,
+      typeof REAL_SALT_LAKE_TEAM !== "undefined" ? REAL_SALT_LAKE_TEAM : null,
+
     ].filter(Boolean);
 
     europeanTeams.forEach(euroTeam => {
@@ -2286,10 +2314,11 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     }
 
-    // Deduplicate availableList by player unique name & position key so no player appears twice
+    // Deduplicate availableList by player unique photo TM ID or name, position & nationality so distinct players never collide
     const seenPlayerKeys = new Map();
     availableList.forEach(item => {
-      const key = (item.player.name || "").trim().toLowerCase() + "_" + (item.player.pos || "");
+      const tmMatch = (item.player.photo || "").match(/\/(\d+)-/);
+      const key = tmMatch ? ("tm_" + tmMatch[1]) : ((item.player.name || "").trim().toLowerCase() + "_" + (item.player.pos || "") + "_" + (item.player.nat || ""));
       if (!seenPlayerKeys.has(key)) {
         seenPlayerKeys.set(key, item);
       } else {
@@ -2591,6 +2620,16 @@ document.addEventListener("DOMContentLoaded", () => {
         typeof VIKTORIAPLZEN_TEAM !== "undefined" ? VIKTORIAPLZEN_TEAM : null,
         typeof SPARTEPRAGUE_TEAM !== "undefined" ? SPARTEPRAGUE_TEAM : null,
         typeof SLAVIAPRAGUE_TEAM !== "undefined" ? SLAVIAPRAGUE_TEAM : null,
+        typeof INTER_MIAMI_TEAM !== "undefined" ? INTER_MIAMI_TEAM : null,
+        typeof CHICAGO_FIRE_TEAM !== "undefined" ? CHICAGO_FIRE_TEAM : null,
+        typeof ORLANDO_CITY_TEAM !== "undefined" ? ORLANDO_CITY_TEAM : null,
+        typeof NEW_YORK_RED_BULLS_TEAM !== "undefined" ? NEW_YORK_RED_BULLS_TEAM : null,
+        typeof LOS_ANGELES_GALAXY_TEAM !== "undefined" ? LOS_ANGELES_GALAXY_TEAM : null,
+        typeof LOS_ANGELES_TEAM !== "undefined" ? LOS_ANGELES_TEAM : null,
+        typeof AUSTIN_TEAM !== "undefined" ? AUSTIN_TEAM : null,
+        typeof DALLAS_TEAM !== "undefined" ? DALLAS_TEAM : null,
+        typeof REAL_SALT_LAKE_TEAM !== "undefined" ? REAL_SALT_LAKE_TEAM : null,
+
       ].filter(Boolean);
       sellerTeam = allEuroTeams.find(t => t.id === sellerTeamId) || null;
     }

@@ -1,0 +1,1988 @@
+{
+  "Inter Miami CF": [
+    {
+      "name": "Dayne St. Clair",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/439750-1771695035.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Rocco Ríos Novo",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/661126-1771694925.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Luis Barraza",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/644782-1771694207.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 300000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Micael",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/867847-1771694541.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Gonzalo Luján",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/896536-1771694673.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Maximiliano Falcón",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/437993-1771694584.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1800000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Ian Fray",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/744586-1771694640.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Fricio Caicedo",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1317620-1785160175.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Tyler Hall",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/994254-1740775233.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Daniel Sumalla",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1387079-1778766648.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Sergio Reguilón",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/282429-1771694864.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Ezequiel Abadia-Reda",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1046966-1775232844.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Facundo Mura",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/642759-1771694797.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Israel Boatwright",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1008456-1740774975.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 25000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Casemiro",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/16306-1785160213.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 6000000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "David Ayala",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/661094-1771694185.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Yannick Bright",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/634692-1771694417.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Rodrigo De Paul",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/255901-1771694448.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 14000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Telasco Segovia",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/858719-1771694956.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 6000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Matías Galarza",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/661269-1790104980.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Santi Morales",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1007387-1771694767.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 125000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Alexander Shaw",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1335512-1775232737.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Preston Plambeck",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1382553-1778766549.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 150000,
+      "position": "Left Midfield"
+    },
+    {
+      "name": "Mateo Silvetti",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1213080-1771694988.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 6000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Riquelme Fillipi",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1124298-1790104989.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Dániel Pintér",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1096186-1771694831.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Lionel Messi",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/28003-1771694720.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 15000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Tadeo Allende",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/872184-1771694156.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Lovend's Delinois",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1020589-1786995071.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 150000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Germán Berterame",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/401572-1771694234.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 12000000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Luis Suárez",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/44352-1771695059.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Centre-Forward"
+    }
+  ],
+  "Chicago Fire FC": [
+    {
+      "name": "Chris Brady",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/765504-1771695668.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Josh Cohen",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/398015-1771695700.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Jeff Gal",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/553399-1771696040.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 75000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Mbekezeli Mbokazi",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1378320-1771596912.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 8000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Andreas Hanche-Olsen",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/370683-1789287587.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2800000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Jack Elliott",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/490362-1771695874.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Mauricio Pineda",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/345621-1771696262.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1200000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Sam Rogers",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/497574-1771596813.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Noah Allen",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/819603-1789287646.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Andrew Gutman",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/638408-1771696139.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Leonardo Barroso",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/741501-1771695582.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Jonathan Dean",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/635864-1771695836.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Djé D'Avilla",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/890368-1771695801.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4000000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Anzor Mekvabishvili",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/502671-1789287553.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Anton Salétros",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/249102-1785168797.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Robin Lod",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/173573-1771596858.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Sergio Oregel",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/830604-1771597049.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Maren Haile-Selassie",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/421807-1771696194.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1800000,
+      "position": "Right Midfield"
+    },
+    {
+      "name": "André Franco",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/448470-1771696007.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1200000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Johan Gómez",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/673925-1789287610.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "David Poreba",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/986794-1740682253.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Robert Turdean",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1193854-1751148305.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Jonathan Bamba",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/292818-1771695536.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Philip Zinckernagel",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/271098-1771596883.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Puso Dithejane",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1151605-1771597146.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Robert Lewandowski",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/38253-1784310398.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 7000000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Dean Boltz",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1356044-1771695606.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 125000,
+      "position": "Centre-Forward"
+    }
+  ],
+  "Orlando City SC": [
+    {
+      "name": "Maxime Crépeau",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/189014-1771712360.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1800000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Javier Otero",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/750807-1771712694.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 150000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Tristan Himes",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1363136-1775233921.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "David Brekalo",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/371864-1771712326.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Iago Teodoro",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1012174-1771712499.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Nolan Miller",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/999129-1771712604.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Robin Jansson",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/151678-1771712474.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Clovis Archange",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1341173-1785161911.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Vinícius Nogueira",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1110258-1770442297.png?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Adrián Marín",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/295414-1771712561.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Bernardo Rhein",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1272232-1778430425.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Griffin Dorsey",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/405187-1771712389.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Zakaria Taifi",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1049104-1771712835.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Braian Ojeda",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/491596-1771712634.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Luis Otávio",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1253921-1771712533.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Wilder Cartagena",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/224669-1711186287.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1200000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Joran Gerbet",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/813063-1771712434.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Eduard Atuesta",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/469135-1771712304.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Martín Ojeda",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/440988-1771712655.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 9000000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Tiago",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1083095-1771712813.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Iván Angulo",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/498686-1771712282.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Tyrese Spicer",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1214898-1771712790.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Harvey Sarajian",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1503054-1771712764.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Marco Pasalic",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/395928-1771712720.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 6500000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Gustavo Caraballo",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1056807-1771712236.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 250000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Antoine Griezmann",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/125781-1775233998.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 8000000,
+      "position": "Second Striker"
+    },
+    {
+      "name": "Justin Ellis",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1008429-1771712410.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Daryl Dike",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/638741-1785161887.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Centre-Forward"
+    }
+  ],
+  "New York Red Bulls": [
+    {
+      "name": "Ethan Horvath",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/242284-1771716428.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "John McCarthy",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/271718-1771716654.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 300000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "AJ Marcucci",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/884244-1771716551.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Tobias Szewczyk",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/default.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Robert Voloder",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/452392-1771717080.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Julián Bazán",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1097930-1778846863.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Tim Parker",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/354737-1771716871.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 300000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Matthew Dos Santos",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1273983-1771716305.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Omar Valencia",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1002223-1771717032.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Devin Padelford",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/993090-1790879723.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Jahkeele Marshall-Rutty",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/640852-1771716625.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Dylan Nealis",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/638385-1771716803.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1800000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Justin Che",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/796429-1771716102.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Juan Mina",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/742488-1771716711.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "David Ruíz",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/914681-1790879691.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Adri Mehmeti",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1193844-1778846796.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 8000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Ronald Donkor",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1135739-1771716195.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Nehuén Benedetti",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1202094-1771716051.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Jorge Ruvalcaba",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/950873-1771716958.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 6000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Cade Cowell",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/647235-1771716149.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3800000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Emil Forsberg",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/111078-1771716268.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1800000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Mohammed Sofo",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1143504-1771716985.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Andy Rojas",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1056759-1771716895.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Rafael Mosquera",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/892175-1771716771.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 300000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Dennis Nelich",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1386480-1790879758.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Cameron Harper",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/699461-1771716402.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Julian Hall",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1054470-1771716377.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 8000000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Eric-Maxim Choupo-Moting",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/45660-1771716122.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Mijahir Jiménez",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1226831-1785169137.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Tanner Rosborough",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1132396-1771716928.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Centre-Forward"
+    }
+  ],
+  "Los Angeles Galaxy": [
+    {
+      "name": "Novak Mićović",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/599329-1771691409.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "JT Marcinkowski",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/336163-1771691383.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Brady Scott",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/370844-1771693693.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 125000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Justin Haak",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/610628-1771691308.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Jakob Glesnes",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/185636-1771691267.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Carlos Garcés",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/927635-1771691242.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Chris Rindov",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1113057-1771691700.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 150000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Maya Yoshida",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/81789-1771693867.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Julián Aude",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/661128-1771690947.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "John Nelson",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/351504-1771691516.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Riley Dalgado",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/994253-1771691143.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Calegari",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/686597-1790102020.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Harbor Miller",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1010906-1771691449.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Lucas Sanabria",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1220232-1771693654.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Riqui Puig",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/331511-1740776617.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 10000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Sergi Roberto",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/85370-1790102065.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1200000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Elijah Wynder",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/667157-1771693754.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1200000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Pablo Ruiz",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/401580-1790102550.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Isaiah Parente",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/637451-1771691584.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 350000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Marco Reus",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/35207-1771691672.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Erik Thommy",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/156779-1771693714.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1200000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Joseph Paintsil",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/534435-1771691554.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 6000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Hirving Lozano",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/316889-1790102561.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Robert Taylor",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/251836-1784468658.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Troy Elgersma",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1523289-1778254467.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 300000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "João Klauss",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/498862-1771691331.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Kyogo Furuhashi",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/489463-1785170431.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Centre-Forward"
+    }
+  ],
+  "Los Angeles FC": [
+    {
+      "name": "Hugo Lloris",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/17965-1771690112.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Thomas Hasal",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/487505-1771689988.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Cabral Carter",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/999364-1771689810.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 75000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Ryan Porteous",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/446093-1771690339.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Eddie Segura",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/459466-1771690400.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Nkosi Tafari",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/501877-1771690240.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Yevgen Cheberko",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/343153-1784468100.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1200000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Aaron Long",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/271072-1771690144.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Kenny Nielsen",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/504152-1771690209.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Christian Díaz",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1008508-1784468139.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Ryan Hollingshead",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/256354-1771690049.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Sergi Palencia",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/268176-1771690302.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Igor Jesus",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/978037-1771690082.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Sergio Vásquez",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/983022-1790103175.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Timothy Tillman",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/310662-1771690506.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Mark Delgado",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/222565-1771689870.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Jude Terry",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1046464-1771690477.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Mathieu Choinière",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/589006-1771689836.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Ryan Raposo",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/638798-1771690366.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Left Midfield"
+    },
+    {
+      "name": "Leo Walta",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/674054-1790103246.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Heung-min Son",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/91845-1771690023.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 15000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Denis Bouanga",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/236045-1771689720.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 8000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Jacob Shaffelburg",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/637632-1771690425.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Tyler Boyd",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/203330-1771689777.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Tommy Mihalić",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/502701-1784468280.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 150000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Thayllon",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1225124-1790103269.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Armindo Sieb",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/569033-1787604026.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Second Striker"
+    },
+    {
+      "name": "Jeremy Ebobisse",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/460529-1771689938.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Centre-Forward"
+    }
+  ],
+  "Austin FC": [
+    {
+      "name": "Roberto van der Tier",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/default.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Midfielder"
+    }
+  ],
+  "FC Dallas": [
+    {
+      "name": "Jonathan Sirois",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/749407-1771675907.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Daniel",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/530421-1784467377.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Michael Collodi",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/469783-1771674901.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Osaze Urhoghide",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/491738-1771676047.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Lalas Abubakar",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/482611-1771674534.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 300000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Álvaro Augusto",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1175220-1757774615.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Sebastien Ibeagha",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/170854-1771675205.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Slade Starnes",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1499041-1771675943.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Kaka Scabin",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1284488-1778845855.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Nolan Norris",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/830602-1771675687.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Joshua Torquato",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1384705-1771676017.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Shaq Moore",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/336168-1771675473.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Geovane Jesus",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/867483-1771675243.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Enzo Newman",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1372672-1771675643.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Kaick",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1086377-1771675165.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3500000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Patrickson Delgado",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/659802-1771675033.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Ran Binyamin",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/984971-1771674653.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1200000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Christian Cappis",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/544931-1771674841.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Ramiro",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/258070-1771674616.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 500000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Clay Holstad",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/637485-1785169914.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 250000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Diego García",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/917594-1771675120.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 75000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Caleb Swann",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1356836-1771675975.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 50000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Herman Johansson",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/744853-1771675287.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1800000,
+      "position": "Right Midfield"
+    },
+    {
+      "name": "Joaquín Valiente",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/803018-1778845902.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Daniel Job",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1237900-1757866797.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Benji Flowers",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1458004-1784467550.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Daniel Baran",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1189626-1784467455.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Santiago Moreno",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/654766-1774730806.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Anderson Julio",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/310640-1771675324.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2500000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Bernard Kamungo",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/876809-1771675361.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Sam Sarver",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/724414-1771675794.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Petar Musa",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/387110-1771675545.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 12000000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Logan Farrington",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1214806-1771675065.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4000000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Ricky Louis",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1492796-1771675415.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 75000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Nicholas Simmonds",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1105464-1771675865.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 75000,
+      "position": "Centre-Forward"
+    }
+  ],
+  "Real Salt Lake": [
+    {
+      "name": "Rafael Cabral",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/103916-1771718769.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 200000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Mason Stajduhar",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/401361-1771719150.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 175000,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Max Kerkvliet",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1368116-1771718235.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Goalkeeper"
+    },
+    {
+      "name": "Luc De Fougerolles",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/921995-1760114291.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 5000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Justen Glad",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/334597-1771719378.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Juan Jose Arias",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/989937-1771717805.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Philip Quinton",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/637733-1771718737.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Kobi Henry",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/746830-1771718094.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Centre-Back"
+    },
+    {
+      "name": "Juan Manuel Sanabria",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/446106-1771718886.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4000000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Lukas Engel",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/511534-1771717974.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Alexandros Katranis",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/324341-1771718190.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Sam Junqua",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/644781-1771718162.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 800000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "Luis Rivera",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/999379-1771718823.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 50000,
+      "position": "Left-Back"
+    },
+    {
+      "name": "DeAndre Yedlin",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/255916-1771719067.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Gio Villa",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1002551-1771719007.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Right-Back"
+    },
+    {
+      "name": "Emeka Eneli",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/670168-1771753469.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Colin Guske",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1245667-1771712453.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Defensive Midfield"
+    },
+    {
+      "name": "Stijn Spierings",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/241501-1771718969.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1800000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Noel Caliskan",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/343334-1771717863.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1800000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Griffin Dillon",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/892004-1771717929.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Luca Moisa",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1054541-1771753550.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 600000,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Antonio Riquelme",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1368117-1771718793.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Central Midfield"
+    },
+    {
+      "name": "Diego Luna",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/880626-1771718507.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 8000000,
+      "position": "Left Midfield"
+    },
+    {
+      "name": "Owen Anderson",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1007389-1771717778.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 125000,
+      "position": "Attacking Midfield"
+    },
+    {
+      "name": "Saba Lobjanidze",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/251029-1785168518.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 2000000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Dusan Zagar",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/default.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1500000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Zach Booth",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/746838-1771719284.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 350000,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Chance Cowell",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1011269-1771717894.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Left Winger"
+    },
+    {
+      "name": "Morgan Guilavogui",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/691786-1771718061.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 4500000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Aiden Hezarkhani",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1242126-1771718136.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 3000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Taylor Booth",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/513963-1764688522.png?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Dominik Marczuk",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/699488-1771718538.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 1000000,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Diego Rocío",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/987508-1785168547.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Van Parker",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/default.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Omar Marquez",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1054495-1771718560.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 0,
+      "position": "Right Winger"
+    },
+    {
+      "name": "Sergi Solans",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1090787-1771718933.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 5000000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Ariath Piol",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1109953-1771718693.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 400000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Jason Shokalook",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1214849-1771696296.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 250000,
+      "position": "Centre-Forward"
+    },
+    {
+      "name": "Lineker Rodrigues",
+      "photo": "https://img.a.transfermarkt.technology/portrait/medium/1357578-1778846997.jpg?lm=4711",
+      "age": 0,
+      "country": "",
+      "marketValue": 100000,
+      "position": "Centre-Forward"
+    }
+  ]
+}
