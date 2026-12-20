@@ -1688,10 +1688,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const top10 = playerList.slice(0, 10);
 
+    const prizeConfig = [
+      { badge: "🥇 1.", prize: "3.50M", color: "var(--accent-gold)" },
+      { badge: "🥈 2.", prize: "2.50M", color: "#cbd5e1" },
+      { badge: "🥉 3.", prize: "1.70M", color: "#fb923c" }
+    ];
+
     let html = `
       <div style="font-size:14px; font-weight:800; color:var(--accent-gold); margin-bottom:8px; display:flex; justify-content:space-between; align-items:center;">
         <span>${titleText} (Top 10)</span>
         <span style="font-size:11px; color:var(--text-muted);">Süper Lig Sezon Verileri</span>
+      </div>
+      <div style="font-size:12px; color:var(--accent-gold); margin-bottom:12px; background:rgba(245,158,11,0.08); border:1px solid rgba(245,158,11,0.25); padding:8px 12px; border-radius:var(--radius-sm); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:6px;">
+        <span>💰 <strong>Sezon Sonu Bütçe Ödülü:</strong> 🥇 1. Takıma: <strong>+€3.50M</strong> • 🥈 2. Takıma: <strong>+€2.50M</strong> • 🥉 3. Takıma: <strong>+€1.70M</strong></span>
+        <span style="font-size:11px; color:var(--text-muted);">Sezon sonunda takım bütçesine eklenir</span>
       </div>
     `;
 
@@ -1717,6 +1727,11 @@ document.addEventListener("DOMContentLoaded", () => {
         const valScore = tabType === "goals" ? item.goals : (tabType === "assists" ? item.assists : (tabType === "saves" ? item.saves : item.motm));
         const avatarBg = item.player.photo ? `background-image:url('${item.player.photo}')` : '';
 
+        let prizeBadge = "";
+        if (index < 3 && valScore > 0) {
+          prizeBadge = `<span class="badge-pill" style="color:${prizeConfig[index].color}; border-color:${prizeConfig[index].color}; font-size:10px; padding:2px 7px; font-weight:800; margin-right:8px;">🎁 +€${prizeConfig[index].prize}</span>`;
+        }
+
         return `
           <div class="leaderboard-row">
             <div class="leaderboard-rank" style="color: ${index === 0 ? 'var(--accent-gold)' : (index < 3 ? '#ffffff' : 'var(--text-muted)')};">
@@ -1735,8 +1750,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 </div>
               </div>
             </div>
-            <div class="leaderboard-score">
-              ${valScore} <span style="font-size:11px; font-weight:600; color:var(--text-muted);">${statLabel}</span>
+            <div class="leaderboard-score" style="display:flex; align-items:center;">
+              ${prizeBadge}
+              <span>${valScore} <span style="font-size:11px; font-weight:600; color:var(--text-muted);">${statLabel}</span></span>
             </div>
           </div>
         `;
@@ -3217,6 +3233,116 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
+  /* ==========================================================================
+     INDIVIDUAL KRALLIK & AWARDS PRIZE SYSTEM
+     ========================================================================== */
+  const INDIVIDUAL_AWARD_PRIZES = [
+    { rank: 1, prize: 3.50, badge: "🥇 1.", title: "1.lik Ödülü", color: "var(--accent-gold)" },
+    { rank: 2, prize: 2.50, badge: "🥈 2.", title: "2.lik Ödülü", color: "#cbd5e1" },
+    { rank: 3, prize: 1.70, badge: "🥉 3.", title: "3.lük Ödülü", color: "#fb923c" }
+  ];
+
+  function calculateSeasonIndividualAwards() {
+    let allPlayers = [];
+    TEAMS_DATA.forEach(team => {
+      team.squad.forEach(p => {
+        allPlayers.push({ player: p, team: team });
+      });
+    });
+
+    // 1. Gol Krallığı
+    const topScorers = [...allPlayers]
+      .filter(i => (i.player.goals || 0) > 0)
+      .sort((a, b) => (b.player.goals || 0) - (a.player.goals || 0) || (b.player.rating || 0) - (a.player.rating || 0));
+
+    // 2. Asist Krallığı
+    const topAssisters = [...allPlayers]
+      .filter(i => (i.player.assists || 0) > 0)
+      .sort((a, b) => (b.player.assists || 0) - (a.player.assists || 0) || (b.player.rating || 0) - (a.player.rating || 0));
+
+    // 3. Kurtarış Krallığı (Kaleciler)
+    const topGks = [...allPlayers]
+      .filter(i => i.player.pos === "GK" && (i.player.saves || 0) > 0)
+      .sort((a, b) => (b.player.saves || 0) - (a.player.saves || 0) || (b.player.rating || 0) - (a.player.rating || 0));
+
+    // 4. Maçın Oyuncusu Krallığı (MOTM)
+    const topMotms = [...allPlayers]
+      .filter(i => (i.player.motmCount || 0) > 0)
+      .sort((a, b) => {
+        const aScore = (a.player.motmCount || 0) * 10 + (a.player.totalRating && a.player.matchesPlayed ? (a.player.totalRating / a.player.matchesPlayed) : 0);
+        const bScore = (b.player.motmCount || 0) * 10 + (b.player.totalRating && b.player.matchesPlayed ? (b.player.totalRating / b.player.matchesPlayed) : 0);
+        return bScore - aScore || (b.player.rating || 0) - (a.player.rating || 0);
+      });
+
+    const categories = [
+      {
+        id: "goals",
+        title: "GOL KRALI (Altın Ayakkabı)",
+        shortTitle: "Gol Krallığı",
+        icon: "⚽",
+        statKey: "goals",
+        unit: "Gol",
+        accentColor: "var(--accent-red)",
+        list: topScorers
+      },
+      {
+        id: "assists",
+        title: "ASİST KRALI (Altın Pas)",
+        shortTitle: "Asist Krallığı",
+        icon: "🅰️",
+        statKey: "assists",
+        unit: "Asist",
+        accentColor: "var(--accent-gold)",
+        list: topAssisters
+      },
+      {
+        id: "saves",
+        title: "ALTIN ELDİVEN (Kurtarış)",
+        shortTitle: "Kurtarış Krallığı",
+        icon: "🧤",
+        statKey: "saves",
+        unit: "Kurtarış",
+        accentColor: "var(--accent-purple)",
+        list: topGks
+      },
+      {
+        id: "motm",
+        title: "SEZONUN OYUNCUSU (MVP)",
+        shortTitle: "Maçın Oyuncusu (MOTM)",
+        icon: "🌟",
+        statKey: "motmCount",
+        unit: "MOTM",
+        accentColor: "var(--accent-green)",
+        list: topMotms
+      }
+    ];
+
+    return categories.map(cat => {
+      const top3 = [];
+      for (let i = 0; i < 3; i++) {
+        const item = cat.list[i];
+        if (item) {
+          const prizeConfig = INDIVIDUAL_AWARD_PRIZES[i];
+          top3.push({
+            rank: i + 1,
+            player: item.player,
+            team: item.team,
+            statValue: cat.id === "motm" ? (item.player.motmCount || 0) : (item.player[cat.statKey] || 0),
+            avgRating: item.player.matchesPlayed ? (item.player.totalRating / item.player.matchesPlayed).toFixed(2) : null,
+            prize: prizeConfig.prize,
+            badge: prizeConfig.badge,
+            color: prizeConfig.color
+          });
+        }
+      }
+      return {
+        ...cat,
+        top3: top3,
+        winner: top3[0] || null
+      };
+    });
+  }
+
   function launchSeasonFinaleCeremony() {
     if (!leagueTable || leagueTable.length === 0) return;
 
@@ -3228,43 +3354,32 @@ document.addEventListener("DOMContentLoaded", () => {
     const champion = championRow.team;
     const isUserChampion = userTeam && champion.id === userTeam.id;
 
-    // 2. Aggregate all players for awards
-    let allPlayers = [];
-    TEAMS_DATA.forEach(team => {
-      team.squad.forEach(p => {
-        allPlayers.push({ player: p, team: team });
+    // 2. Individual Awards & Prizes
+    const awardCategories = calculateSeasonIndividualAwards();
+    const userAwardsWon = [];
+    let totalUserAwardBonus = 0;
+
+    awardCategories.forEach(cat => {
+      cat.top3.forEach(w => {
+        if (userTeam && w.team.id === userTeam.id) {
+          userAwardsWon.push({
+            category: cat.shortTitle,
+            player: w.player,
+            rank: w.rank,
+            badge: w.badge,
+            prize: w.prize,
+            statValue: w.statValue,
+            unit: cat.unit
+          });
+          totalUserAwardBonus += w.prize;
+        }
       });
     });
-
-    // Gol Kralı (Top Scorer)
-    const topScorers = [...allPlayers].sort((a, b) => (b.player.goals || 0) - (a.player.goals || 0));
-    const topScorer = topScorers[0] || null;
-
-    // Asist Kralı (Top Playmaker)
-    const topAssisters = [...allPlayers].sort((a, b) => (b.player.assists || 0) - (a.player.assists || 0));
-    const topAssister = topAssisters[0] || null;
-
-    // Kurtarış Kralı (Golden Glove / Top Goalkeeper)
-    const topGks = [...allPlayers].filter(item => item.player.pos === "GK").sort((a, b) => (b.player.saves || 0) - (a.player.saves || 0));
-    const topGk = topGks[0] || null;
-
-    // Sezonun Oyuncusu (MVP / Maçın Adamı Lideri)
-    const topMotms = [...allPlayers].sort((a, b) => {
-      const aScore = (a.player.motmCount || 0) * 10 + (a.player.totalRating && a.player.matchesPlayed ? (a.player.totalRating / a.player.matchesPlayed) : 0);
-      const bScore = (b.player.motmCount || 0) * 10 + (b.player.totalRating && b.player.matchesPlayed ? (b.player.totalRating / b.player.matchesPlayed) : 0);
-      return bScore - aScore;
-    });
-    const seasonMvp = topMotms[0] || null;
+    totalUserAwardBonus = +(totalUserAwardBonus.toFixed(2));
 
     // Render Modal Content
     const modalContent = document.getElementById("season-ceremony-card-content");
     if (!modalContent) return;
-
-    const scorerAvatar = topScorer?.player?.photo ? `background-image:url('${topScorer.player.photo}')` : '';
-    const assisterAvatar = topAssister?.player?.photo ? `background-image:url('${topAssister.player.photo}')` : '';
-    const gkAvatar = topGk?.player?.photo ? `background-image:url('${topGk.player.photo}')` : '';
-    const mvpAvatar = seasonMvp?.player?.photo ? `background-image:url('${seasonMvp.player.photo}')` : '';
-    const mvpAvg = seasonMvp?.player?.matchesPlayed ? (seasonMvp.player.totalRating / seasonMvp.player.matchesPlayed).toFixed(2) : "8.5";
 
     modalContent.innerHTML = `
       <div style="text-align: center; position: relative;">
@@ -3329,95 +3444,83 @@ document.addEventListener("DOMContentLoaded", () => {
           ℹ️ <em>Ayrıca yeni sezona geçildiğinde tüm takımların bütçelerine, lig başlangıç bütçelerinin onda biri (1/10) eklenir.</em>
         </div>
 
+        <!-- User Team Krallık Awards Banner (If any won) -->
+        ${userAwardsWon.length > 0 ? `
+          <div class="glass-card" style="margin: 16px 0 20px 0; padding: 14px 18px; text-align: left; border: 1px solid var(--accent-gold); background: rgba(245,158,11,0.08); box-shadow: 0 0 15px rgba(245,158,11,0.2);">
+            <div style="font-size: 15px; font-weight: 800; color: var(--accent-gold); display: flex; align-items: center; gap: 8px;">
+              <span>🎁</span>
+              <span>Tebrikler! Takımınız Bireysel Krallık Ödüllerinden Toplam +€${totalUserAwardBonus.toFixed(2)}M Kazandı!</span>
+            </div>
+            <div style="font-size: 12.5px; color: var(--text-muted); margin-top: 6px; display: flex; flex-wrap: wrap; gap: 8px;">
+              ${userAwardsWon.map(a => `<span style="background: rgba(255,255,255,0.05); padding: 4px 10px; border-radius: 6px; border: 1px solid var(--glass-border); color: var(--text-main); font-size:12px;"><strong>${a.badge} ${a.player.name}</strong> (${a.category} - ${a.statValue} ${a.unit}): <strong style="color:var(--accent-green);">+€${a.prize.toFixed(2)}M</strong></span>`).join("")}
+            </div>
+          </div>
+        ` : `
+          <div style="font-size: 12.5px; color: var(--text-muted); text-align: left; margin: 12px 0 18px 0; background: rgba(255,255,255,0.03); padding: 10px 14px; border-radius: var(--radius-sm); border: 1px solid var(--glass-border);">
+            ℹ️ <em><strong>Bireysel Para Ödülleri:</strong> Her kategoride 🥇 1. olanın takımına <strong>+€3.50M</strong>, 🥈 2. olanın takımına <strong>+€2.50M</strong>, 🥉 3. olanın takımına <strong>+€1.70M</strong> bütçe ödülü eklenir.</em>
+          </div>
+        `}
+
         <!-- Season Individual Awards Grid -->
-        <h3 style="font-size: 18px; font-weight: 800; text-align: left; margin: 24px 0 12px 0; color: var(--text-main); display: flex; align-items: center; gap: 8px;">
-          <span>🌟 Sezonun Kralları ve Bireysel Ödülleri</span>
+        <h3 style="font-size: 18px; font-weight: 800; text-align: left; margin: 24px 0 12px 0; color: var(--text-main); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px;">
+          <span>🌟 Sezonun Kralları ve Bireysel Para Ödülleri</span>
+          <span style="font-size: 12px; color: var(--accent-gold); font-weight: 600;">🥇 3.50M • 🥈 2.50M • 🥉 1.70M</span>
         </h3>
 
         <div class="awards-grid">
-          <!-- 1. Gol Kralı -->
-          <div class="award-item-card" style="border-top: 3px solid var(--accent-red);">
-            <div>
-              <div class="award-badge-title" style="color: var(--accent-red);">
-                <span>⚽ GOL KRALI (Altın Ayakkabı)</span>
-              </div>
-              <div style="display: flex; align-items: center; gap: 10px; margin: 8px 0;">
-                <div class="transfer-avatar" style="width: 44px; height: 44px; ${scorerAvatar}"></div>
-                <div>
-                  <div style="font-weight: 800; font-size: 14px; color: var(--text-main);">${topScorer ? topScorer.player.name : '—'}</div>
-                  <div style="font-size: 11px; color: var(--text-muted); display: flex; align-items: center; gap: 4px; margin-top: 2px;">
-                    ${topScorer ? `<img src="${topScorer.team.logo}" alt="" class="team-header-logo" onerror="this.outerHTML='<span>${topScorer.team.badge}</span>'"/> <span>${topScorer.team.shortName}</span>` : ''}
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div style="font-size: 18px; font-weight: 900; color: var(--accent-red); margin-top: 8px;">
-              ⚽ ${topScorer ? (topScorer.player.goals || 0) : 0} <span style="font-size: 12px; color: var(--text-muted); font-weight: 600;">Gol</span>
-            </div>
-          </div>
+          ${awardCategories.map(cat => {
+            const winner = cat.winner;
+            const winnerAvatar = winner?.player?.photo ? `background-image:url('${winner.player.photo}')` : '';
+            const isWinnerUser = userTeam && winner?.team?.id === userTeam.id;
 
-          <!-- 2. Asist Kralı -->
-          <div class="award-item-card" style="border-top: 3px solid var(--accent-gold);">
-            <div>
-              <div class="award-badge-title" style="color: var(--accent-gold);">
-                <span>🅰️ ASİST KRALI (Altın Pas)</span>
-              </div>
-              <div style="display: flex; align-items: center; gap: 10px; margin: 8px 0;">
-                <div class="transfer-avatar" style="width: 44px; height: 44px; ${assisterAvatar}"></div>
+            return `
+              <div class="award-item-card" style="border-top: 3px solid ${cat.accentColor}; display: flex; flex-direction: column; justify-content: space-between;">
                 <div>
-                  <div style="font-weight: 800; font-size: 14px; color: var(--text-main);">${topAssister ? topAssister.player.name : '—'}</div>
-                  <div style="font-size: 11px; color: var(--text-muted); display: flex; align-items: center; gap: 4px; margin-top: 2px;">
-                    ${topAssister ? `<img src="${topAssister.team.logo}" alt="" class="team-header-logo" onerror="this.outerHTML='<span>${topAssister.team.badge}</span>'"/> <span>${topAssister.team.shortName}</span>` : ''}
+                  <div class="award-badge-title" style="color: ${cat.accentColor}; display: flex; justify-content: space-between; align-items: center;">
+                    <span>${cat.icon} ${cat.title}</span>
                   </div>
-                </div>
-              </div>
-            </div>
-            <div style="font-size: 18px; font-weight: 900; color: var(--accent-gold); margin-top: 8px;">
-              🅰️ ${topAssister ? (topAssister.player.assists || 0) : 0} <span style="font-size: 12px; color: var(--text-muted); font-weight: 600;">Asist</span>
-            </div>
-          </div>
 
-          <!-- 3. Kurtarış Kralı -->
-          <div class="award-item-card" style="border-top: 3px solid var(--accent-purple);">
-            <div>
-              <div class="award-badge-title" style="color: var(--accent-purple);">
-                <span>🧤 ALTIN ELDİVEN (Kurtarış)</span>
-              </div>
-              <div style="display: flex; align-items: center; gap: 10px; margin: 8px 0;">
-                <div class="transfer-avatar" style="width: 44px; height: 44px; ${gkAvatar}"></div>
-                <div>
-                  <div style="font-weight: 800; font-size: 14px; color: var(--text-main);">${topGk ? topGk.player.name : '—'}</div>
-                  <div style="font-size: 11px; color: var(--text-muted); display: flex; align-items: center; gap: 4px; margin-top: 2px;">
-                    ${topGk ? `<img src="${topGk.team.logo}" alt="" class="team-header-logo" onerror="this.outerHTML='<span>${topGk.team.badge}</span>'"/> <span>${topGk.team.shortName}</span>` : ''}
+                  <!-- 1. Winner Highlight -->
+                  <div style="display: flex; align-items: center; gap: 10px; margin: 10px 0 8px 0; background: rgba(255,255,255,0.03); padding: 8px; border-radius: var(--radius-sm); border: 1px solid ${isWinnerUser ? 'var(--accent-gold)' : 'transparent'};">
+                    <div class="transfer-avatar" style="width: 44px; height: 44px; min-width: 44px; ${winnerAvatar}"></div>
+                    <div style="text-align: left; flex: 1; min-width: 0;">
+                      <div style="font-weight: 800; font-size: 13.5px; color: var(--text-main); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                        🥇 ${winner ? winner.player.name : '—'} ${isWinnerUser ? '<span style="color:var(--accent-gold); font-size:11px;">⭐(Siz)</span>' : ''}
+                      </div>
+                      <div style="font-size: 11px; color: var(--text-muted); display: flex; align-items: center; gap: 4px; margin-top: 2px;">
+                        ${winner ? `<img src="${winner.team.logo}" alt="" class="team-header-logo" onerror="this.outerHTML='<span>${winner.team.badge}</span>'"/> <span>${winner.team.shortName}</span>` : ''}
+                        ${cat.id === "motm" && winner?.avgRating ? `• <span>⭐ ${winner.avgRating} Puan</span>` : ''}
+                      </div>
+                    </div>
+                    <div style="text-align: right; min-width: 75px;">
+                      <div style="font-size: 15px; font-weight: 900; color: ${cat.accentColor};">
+                        ${winner ? winner.statValue : 0} ${cat.unit}
+                      </div>
+                      <div style="font-size: 11px; font-weight: 800; color: var(--accent-green);">+€3.50M</div>
+                    </div>
                   </div>
-                </div>
-              </div>
-            </div>
-            <div style="font-size: 18px; font-weight: 900; color: var(--accent-purple); margin-top: 8px;">
-              🧤 ${topGk ? (topGk.player.saves || 0) : 0} <span style="font-size: 12px; color: var(--text-muted); font-weight: 600;">Kurtarış</span>
-            </div>
-          </div>
 
-          <!-- 4. Sezonun MVP'si -->
-          <div class="award-item-card" style="border-top: 3px solid var(--accent-green);">
-            <div>
-              <div class="award-badge-title" style="color: var(--accent-green);">
-                <span>🌟 SEZONUN OYUNCUSU (MVP)</span>
-              </div>
-              <div style="display: flex; align-items: center; gap: 10px; margin: 8px 0;">
-                <div class="transfer-avatar" style="width: 44px; height: 44px; ${mvpAvatar}"></div>
-                <div>
-                  <div style="font-weight: 800; font-size: 14px; color: var(--text-main);">${seasonMvp ? seasonMvp.player.name : '—'}</div>
-                  <div style="font-size: 11px; color: var(--text-muted); display: flex; align-items: center; gap: 4px; margin-top: 2px;">
-                    ${seasonMvp ? `<img src="${seasonMvp.team.logo}" alt="" class="team-header-logo" onerror="this.outerHTML='<span>${seasonMvp.team.badge}</span>'"/> <span>${seasonMvp.team.shortName}</span>` : ''}
+                  <!-- 2. and 3. Podium Ranks -->
+                  <div style="margin-top: 6px; padding-top: 6px; border-top: 1px solid var(--glass-border); text-align: left; font-size: 12px; display: flex; flex-direction: column; gap: 4px;">
+                    ${cat.top3.slice(1).map(runner => {
+                      const isRunnerUser = userTeam && runner.team.id === userTeam.id;
+                      return `
+                        <div style="display: flex; justify-content: space-between; align-items: center; color: var(--text-muted); padding: 2px 4px; border-radius: 4px; ${isRunnerUser ? 'background: rgba(245,158,11,0.06); color: var(--text-main); font-weight: 700;' : ''}">
+                          <span style="overflow: hidden; text-overflow: ellipsis; white-space: nowrap; max-width: 170px;">
+                            ${runner.badge} ${runner.player.name} (${runner.team.shortName}) ${isRunnerUser ? '⭐' : ''}
+                          </span>
+                          <span style="display: flex; align-items: center; gap: 6px;">
+                            <span style="font-weight: 700; color: var(--text-main);">${runner.statValue} ${cat.unit}</span>
+                            <span style="color: var(--accent-green); font-weight: 800;">+€${runner.prize.toFixed(2)}M</span>
+                          </span>
+                        </div>
+                      `;
+                    }).join("")}
                   </div>
                 </div>
               </div>
-            </div>
-            <div style="font-size: 15px; font-weight: 900; color: var(--accent-green); margin-top: 8px;">
-              🌟 ${seasonMvp ? (seasonMvp.player.motmCount || 0) : 0} MOTM • ⭐ ${mvpAvg} Puan
-            </div>
-          </div>
+            `;
+          }).join("")}
         </div>
 
         <!-- Action Buttons: Çık & Yeni Sezona Başla -->
@@ -3457,7 +3560,7 @@ document.addEventListener("DOMContentLoaded", () => {
         alert("Lütfen önce takımınızı seçin!");
         return;
       }
-      if (confirm("Mevcut sezon sıfırlanıp 2026/2027 yeni sezon fikstürü oluşturulacaktır. Onaylıyor musunuz?")) {
+      if (confirm("Mevcut sezon sıfırlanıp yeni sezon fikstürü oluşturulacaktır. Krallık ödülleri ve sıralama bonusları kasanıza eklenecektir. Onaylıyor musunuz?")) {
         restartNewSeason();
       }
     };
@@ -3476,7 +3579,34 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function restartNewSeason() {
     const currentSeason = currentSeasonNumber || 1;
-    // Mark season 1 maxed players and reset match stats (preserve training progress)
+
+    // 1. Calculate Individual Krallık Awards & Distribute Cash Prizes BEFORE resetting stats
+    const awardCategories = calculateSeasonIndividualAwards();
+    const userKrallikAwards = [];
+    let totalUserKrallikBonus = 0;
+
+    awardCategories.forEach(cat => {
+      cat.top3.forEach(winner => {
+        if (winner.team && winner.statValue > 0) {
+          winner.team.budget = +((winner.team.budget + winner.prize).toFixed(2));
+          if (userTeam && winner.team.id === userTeam.id) {
+            userKrallikAwards.push({
+              category: cat.shortTitle,
+              playerName: winner.player.name,
+              rank: winner.rank,
+              badge: winner.badge,
+              statValue: winner.statValue,
+              unit: cat.unit,
+              prize: winner.prize
+            });
+            totalUserKrallikBonus += winner.prize;
+          }
+        }
+      });
+    });
+    totalUserKrallikBonus = +(totalUserKrallikBonus.toFixed(2));
+
+    // 2. Mark season 1 maxed players and reset match stats (preserve training progress)
     TEAMS_DATA.forEach(team => {
       team.squad.forEach(p => {
         p.goals = 0;
@@ -3539,11 +3669,13 @@ document.addEventListener("DOMContentLoaded", () => {
       const userBase = userTeam.initialBudget !== undefined ? userTeam.initialBudget : (userTeam.budget || 30.0);
       const userBaseBonus = +(userBase * 0.10).toFixed(2);
       saveSquadToLocalStorage();
-      if (userRankBonus > 0) {
-        showToast(`🎉 ${currentSeasonNumber}. SEZON BAŞLADI! Lig ${userRankIndex}.si olduğunuz için +€${userRankBonus.toFixed(2)}M başarı bonusu ve başlangıç bütçesi bonusu (+€${userBaseBonus.toFixed(2)}M) kasanıza eklendi! Güncel Bütçe: €${userTeam.budget.toFixed(2)}M`);
-      } else {
-        showToast(`🎉 ${currentSeasonNumber}. SEZON BAŞLADI! Başlangıç bütçesi bonusu (+€${userBaseBonus.toFixed(2)}M) kasanıza eklendi. Güncel Kasa: €${userTeam.budget.toFixed(2)}M`);
-      }
+
+      let bonusParts = [];
+      if (userRankBonus > 0) bonusParts.push(`Lig ${userRankIndex}.si (+€${userRankBonus.toFixed(2)}M)`);
+      if (totalUserKrallikBonus > 0) bonusParts.push(`Bireysel Krallık Ödülleri (+€${totalUserKrallikBonus.toFixed(2)}M)`);
+      bonusParts.push(`Başlangıç bütçesi bonusu (+€${userBaseBonus.toFixed(2)}M)`);
+
+      showToast(`🎉 ${currentSeasonNumber}. SEZON BAŞLADI! Kasanıza eklenen ödüller: ${bonusParts.join(", ")}. Güncel Bütçe: €${userTeam.budget.toFixed(2)}M`, 7000);
     } else {
       showToast(`🎉 ${currentSeasonNumber}. SEZON BAŞLADI! Yeni fikstür oluşturuldu.`);
     }

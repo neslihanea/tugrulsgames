@@ -5406,7 +5406,7 @@ const TOTTENHAM_TEAM = {
         "primary": "#132257",
         "secondary": "#f8fafc",
         "primaryGlow": "rgba(19,34,87,0.45)",
-        "secondaryGlow": "rgba(248,250,252,0.35)",
+        "secondaryGlow": "rgba(62, 67, 71, 0.35)",
         "gradient": "linear-gradient(135deg, #132257 0%, #1e3a8a 100%)",
         "headerGlow": "rgba(19,34,87,0.2)",
         "bgMesh": "radial-gradient(circle at 12% 15%, rgba(19,34,87,0.16) 0%, transparent 45%), radial-gradient(circle at 88% 85%, rgba(30,58,138,0.13) 0%, transparent 45%)"
